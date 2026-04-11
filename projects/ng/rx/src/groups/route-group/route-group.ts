@@ -461,7 +461,8 @@ export class RouteGroup<Q extends Index = object, P extends Index = object> exte
         if (routeParams[paramKey]) {
           try {
             data[key] = JSON.parse(routeParams[paramKey]);
-          } catch (e) {
+            // eslint-disable-next-line @typescript-eslint/no-unused-vars
+          } catch (error) {
             data[key] = routeParams[paramKey];
           }
         } else {
