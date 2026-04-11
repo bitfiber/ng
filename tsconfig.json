@@ -20,10 +20,15 @@
     "useDefineForClassFields": false,
     "target": "ES2022",
     "module": "ES2022",
-    "moduleResolution": "node",
-    "lib": ["ES2022", "dom"],
+    "moduleResolution": "bundler",
+    "lib": [
+      "ES2022",
+      "dom"
+    ],
     "paths": {
-      "@bitfiber/ng/rx": ["projects/ng/rx/src/index.ts"]
+      "@bitfiber/ng/rx": [
+        "projects/ng/rx/src/index.ts"
+      ]
     }
   },
   "angularCompilerOptions": {
