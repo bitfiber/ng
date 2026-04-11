@@ -91,6 +91,7 @@ export function createRouteStore<Q extends Index = object, P extends Index = obj
 export class TestRouteStore<Q extends Index = object, P extends Index = object> extends NgStore {
   testGroup: RouteGroup<Q, P>;
 
+  // eslint-disable-next-line @angular-eslint/prefer-inject
   constructor(settings: RouteGroupSettings<Q, P>) {
     super();
     this.testGroup = routeGroup<Q, P>(settings);

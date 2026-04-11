@@ -23,6 +23,7 @@ export class TestSignalStore<T> extends NgStore {
   stringState: SignalStateType<T>;
   numberState: SignalStateType<number>;
 
+  // eslint-disable-next-line @angular-eslint/prefer-inject
   constructor(initialValue: T, initialValue2?: T) {
     super();
     this.testState = signalState<T>(initialValue);

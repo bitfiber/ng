@@ -95,6 +95,7 @@ export class TestRouteFiltersStore<
 > extends NgStore {
   testGroup: RouteFiltersGroup<Q, P>;
 
+  // eslint-disable-next-line @angular-eslint/prefer-inject
   constructor(settings: RouteFiltersGroupSettings<Q, P>) {
     super();
     this.testGroup = routeFiltersGroup<Q, P>(settings);
