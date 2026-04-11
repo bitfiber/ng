@@ -18,10 +18,10 @@
     "importHelpers": true,
     "experimentalDecorators": true,
     "useDefineForClassFields": false,
-    "target": "ES2020",
-    "module": "ES2020",
+    "target": "ES2022",
+    "module": "ES2022",
     "moduleResolution": "node",
-    "lib": ["ES2020", "dom"],
+    "lib": ["ES2022", "dom"],
     "paths": {
       "@bitfiber/ng/rx": ["projects/ng/rx/src/index.ts"]
     }
