@@ -44,7 +44,13 @@ Thumbs.db
 # next.js
 /projects/docs/.next/
 /projects/docs/dist/
+/projects/docs/_pagefind/
 /projects/docs/next-env.d.ts
+/projects/docs/node_modules/
+*.tsbuildinfo
 
 # Superpowers
 /docs/superpowers
+
+.claude/worktrees
+.claude/settings.local.json
