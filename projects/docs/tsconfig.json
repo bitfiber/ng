@@ -1,6 +1,9 @@
 {
   "extends": "../../tsconfig.json",
   "compilerOptions": {
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
     "allowJs": true,
     "noEmit": true,
     "incremental": true,
@@ -8,6 +11,7 @@
     "isolatedModules": true,
     "jsx": "preserve",
     "module": "esnext",
+    "moduleResolution": "bundler",
     "plugins": [
       {
         "name": "next"

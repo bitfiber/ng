@@ -5,21 +5,17 @@ import {getPageMap} from 'nextra/page-map';
 import 'nextra-theme-docs/style.css';
 import '../styles.css';
 
-import {Logo, Footer as FooterContent, gitHost} from '../';
-
-const isProd = process.env.NODE_ENV === 'production';
+import {Logo, Footer as BfFooter, gitHost, isProd, description} from '../';
 
 export const metadata = {
-  description: 'Bitfiber NG Docs',
+  description,
   openGraph: {
-    title: 'Bitfiber NG Docs',
-    description: 'Bitfiber NG Docs',
+    title: description,
+    description,
   },
   appleWebApp: {
-    title: 'Bitfiber NG Docs',
+    title: description,
   },
-  // eslint-disable-next-line @typescript-eslint/naming-convention
-  other: {'msapplication-TileColor': '#fff'},
 };
 
 export default async function RootLayout({children}: {children: ReactNode}) {
@@ -29,35 +25,42 @@ export default async function RootLayout({children}: {children: ReactNode}) {
       dir="ltr"
       suppressHydrationWarning
     >
-      <head>
-        <Head />
+      <Head>
+        <meta
+          name="msapplication-TileColor"
+          content="#fff"
+        />
         <link
           rel="icon"
           type="image/x-icon"
           href={`${isProd ? '/ng' : ''}/assets/favicon.ico`}
         />
-      </head>
+      </Head>
       <body>
         <Layout
           pageMap={await getPageMap()}
           docsRepositoryBase={`${gitHost}tree/main/projects/docs`}
+          navbar={
+            <Navbar
+              logo={<Logo/>}
+              projectLink={gitHost}
+            />
+          }
           sidebar={{
             defaultMenuCollapseLevel: 1,
             autoCollapse: false,
             toggleButton: true,
+          }}
+          toc={{
+            title: 'On This Page',
+            backToTop: true,
           }}
           feedback={{
             labels: 'feedback',
             content: 'Feedback',
             link: `${gitHost}issues`,
           }}
-          navbar={
-            <Navbar
-              logo={<Logo />}
-              projectLink={gitHost}
-            />
-          }
-          footer={<Footer><FooterContent /></Footer>}
+          footer={<Footer><BfFooter/></Footer>}
         >
           {children}
         </Layout>
