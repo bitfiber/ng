@@ -18,9 +18,8 @@ export const metadata = {
   appleWebApp: {
     title: 'Bitfiber NG Docs',
   },
-  other: {
-    'msapplication-TileColor': '#fff',
-  },
+  // eslint-disable-next-line @typescript-eslint/naming-convention
+  other: {'msapplication-TileColor': '#fff'},
 };
 
 export default async function RootLayout({children}: {children: ReactNode}) {
@@ -50,7 +49,7 @@ export default async function RootLayout({children}: {children: ReactNode}) {
           feedback={{
             labels: 'feedback',
             content: 'Feedback',
-            useLink: () => `${gitHost}issues`,
+            link: `${gitHost}issues`,
           }}
           navbar={
             <Navbar
