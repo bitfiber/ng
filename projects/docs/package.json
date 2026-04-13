@@ -4,14 +4,15 @@
   "private": true,
   "scripts": {
     "build": "next build",
+    "postbuild": "pagefind --site .next/server/app --output-path dist/_pagefind",
     "start:dev": "next",
     "start:prod": "cross-env NODE_ENV=local_prod npm run build & npx serve@latest .\\dist\\"
   },
   "peerDependencies": {
-    "next": "~15.1.0",
-    "nextra": "~3.3.0",
-    "nextra-theme-docs": "~3.3.0",
-    "react": "~18.3.0",
-    "react-dom": "~18.3.0"
+    "next": "~15.5.14",
+    "nextra": "~4.6.1",
+    "nextra-theme-docs": "~4.6.1",
+    "react": "~19.1.6",
+    "react-dom": "~19.1.6"
   }
 }
